@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Body Life — Sources</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .policy { max-width: 820px; margin: 0 auto; padding: 4% 5% 8%; text-align: left; line-height: 1.7; color: #ccc; }
+        .policy h2 { color: #D4AF37; font-size: 1.25em; margin-top: 2.2em; letter-spacing: 1px; }
+        .policy h3 { color: #e9c766; font-size: 1.05em; margin-top: 1.6em; }
+        .policy a { color: #D4AF37; }
+        .policy ul { padding-left: 1.3em; }
+        .policy li { margin-bottom: 0.5em; }
+        .policy .updated { color: #888; font-size: 0.95em; }
+        .policy table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.95em; }
+        .policy th, .policy td { border: 1px solid #333; padding: 0.6em; vertical-align: top; }
+        .policy th { color: #D4AF37; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="about.html">THE STUDIO</a>
+            <a href="books.html">BOOKS</a>
+            <a href="apps.html" class="active">APPLICATIONS</a>
+            <a href="miracles.html">LITTLE MIRACLES</a>
+            <a href="art.html">ART & 3D</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero" style="padding: 5% 5% 3%;">
+        <h1>SMART BODY LIFE</h1>
+        <p class="slogan">Sources &amp; Calculations</p>
+    </section>
+
+    <hr>
+
+    <main class="policy">
+        <p class="updated">Last updated: 12 December 2026 · Smart Body Life 3.7.</p>
+        <p class="updated">See also: <a href="sbl-privacy">Privacy Policy</a> · <a href="sbl-terms">Terms of Use</a> · <a href="sbl-disclaimer">Medical Disclaimer</a> · <a href="sbl-sources">Sources</a></p>
+
+        <p>Smart Body Life calculates its numbers with widely used, published methods. Here is what each number is based on.</p>
+
+        <h2>1. Daily calories</h2>
+        <h3>Resting energy — Mifflin–St Jeor equation</h3>
+        <p>Men: 10 × weight (kg) + 6.25 × height (cm) − 5 × age + 5. Women: the same − 161.</p>
+        <ul><li>Mifflin MD, St Jeor ST, et al. A new predictive equation for resting energy expenditure in healthy individuals. <em>The American Journal of Clinical Nutrition</em>, 1990; 51(2): 241–247.</li></ul>
+        <h3>Activity level</h3>
+        <p>Resting energy is multiplied by a standard activity factor: 1.2 (little exercise), 1.375 (1–2 workouts a week), 1.55 (3 or more).</p>
+        <h3>Weight goal</h3>
+        <p>About 7,700 kcal correspond to 1 kg of body fat. The app keeps a gentle pace: 0.5 kg a week for weight loss, 0.25 kg a week for gain, so the size of the goal changes only the time, not the daily deficit.</p>
+
+        <h2>2. Calories burned in activities</h2>
+        <p>Workouts, yoga, tai chi, outdoor and water activities, and walking use MET values (Metabolic Equivalent of Task): kcal = MET × body weight (kg) × hours.</p>
+        <ul><li>Ainsworth BE, Haskell WL, et al. 2011 Compendium of Physical Activities: a second update of codes and MET values. <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 2011; 43(8): 1575–1581.</li></ul>
+
+        <h2>3. Body measurements</h2>
+        <h3>Body Mass Index (BMI)</h3>
+        <p>Weight (kg) ÷ height (m)². Categories follow the World Health Organization.</p>
+        <ul><li>World Health Organization. Body mass index (BMI) — <a href="https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index" target="_blank">who.int</a>.</li></ul>
+        <h3>Body-fat percentage — U.S. Navy method</h3>
+        <p>Estimated from height and neck and waist (plus hips for women) circumferences.</p>
+        <ul><li>Hodgdon JA, Beckett MB. Prediction of percent body fat for U.S. Navy men and women from body circumferences and height. Naval Health Research Center, Reports 84-11 and 84-29, 1984.</li></ul>
+        <h3>Ideal weight — Lorentz formula</h3>
+        <p>(height − 100) − (height − 150) ÷ 4 for men, ÷ 2 for women. A rough guide only.</p>
+
+        <h2>4. Nutrition and water</h2>
+        <ul>
+            <li><strong>Protein:</strong> 1.5 g per kg of body weight; from age 60, 1.2 g per kg of ideal weight — within ranges recommended for active adults and older adults (e.g. PROT-AGE Study Group, Bauer J, et al. <em>J Am Med Dir Assoc</em>, 2013; 14(8): 542–559).</li>
+            <li><strong>Fat:</strong> 25% of daily calories; <strong>carbohydrates:</strong> 40–50%.</li>
+            <li><strong>Water:</strong> about 33 ml per kg of body weight a day (36 ml while losing or gaining weight). Food nutrient values in the dish library are averages from standard food composition data.</li>
+        </ul>
+
+        <h2>5. Artificial intelligence</h2>
+        <p>The food scanner, Voice Log and PlateCraft use Google's Gemini 2.5 Flash model through our own server to recognise food and estimate calories, protein, fat and carbohydrates. These are approximations; see the <a href="sbl-disclaimer">Medical Disclaimer</a> and the <a href="sbl-privacy">Privacy Policy</a>.</p>
+
+        <h2>6. Not medical advice</h2>
+        <p>All numbers are general estimates for healthy adults and do not replace advice from a healthcare professional.</p>
+    </main>
+
+    <footer>
+        <p>© 2026 Nataliia Kuzmenko · <a href="apps.html" style="color:#D4AF37;">Our apps</a></p>
+    </footer>
+
+</body>
+</html>
